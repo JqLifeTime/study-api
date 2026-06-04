@@ -17,6 +17,6 @@
   "homepage": "https://github.com/JqLifeTime/study-api#readme",
   "description": "",
   "engines": {
-    "node": "18.x"
+    "node": "24.x"
   }
 }
